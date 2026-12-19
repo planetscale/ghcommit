@@ -37,6 +37,7 @@ jobs:
       - name: Install GoReleaser
         uses: goreleaser/goreleaser-action@e435ccd777264be153ace6237001ef4d979d3a7a # v6
         with:
+          version: v2.20.6
           install-only: true
 
       - run: make lint
@@ -81,6 +82,7 @@ jobs:
       - name: Install GoReleaser
         uses: goreleaser/goreleaser-action@e435ccd777264be153ace6237001ef4d979d3a7a # v6
         with:
+          version: v2.20.6
           install-only: true
 
       - name: login to ghcr.io
